@@ -12,7 +12,7 @@
   <cbc:BuyerReference>PO-DE-4410</cbc:BuyerReference>
   <cac:AccountingSupplierParty>
     <cac:Party>
-      <cbc:EndpointID schemeID="9930">IE3668997OH</cbc:EndpointID>
+      <cbc:EndpointID schemeID="9935">IE3668997OH</cbc:EndpointID>
       <cac:PostalAddress>
         <cbc:StreetName>14 Fitzwilliam Square</cbc:StreetName>
         <cbc:CityName>Dublin</cbc:CityName>

@@ -1,0 +1,114 @@
+{
+  "kosit": {
+    "repo": "https://github.com/itplr-kosit/xrechnung-testsuite",
+    "tag": "v2026-08-31",
+    "sha": "44c3905c69ca236aa3b94c04be1b7e9bd066ba03",
+    "source_dir": "src/test/business-cases/standard",
+    "license": "Apache-2.0",
+    "files": [
+      {
+        "source": "src/test/business-cases/standard/01.01a-INVOICE_ubl.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.01a-INVOICE_ubl.xml",
+        "sha256": "74fb09c609d5fba15a8c543060998d3b92858f56a81fb5b0ed244d6794e498d1",
+        "bytes": 6742
+      },
+      {
+        "source": "src/test/business-cases/standard/01.01a-INVOICE_uncefact.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.01a-INVOICE_uncefact.xml",
+        "sha256": "727b51982a84c9b406599a7384783570910440ed405c9bb6d918b22442636886",
+        "bytes": 9622
+      },
+      {
+        "source": "src/test/business-cases/standard/01.02a-INVOICE_ubl.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.02a-INVOICE_ubl.xml",
+        "sha256": "0250e3d8d45b14f0ba31c0e928d532ca4fb228442a204d392775aee1cb725501",
+        "bytes": 6564
+      },
+      {
+        "source": "src/test/business-cases/standard/01.02a-INVOICE_uncefact.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.02a-INVOICE_uncefact.xml",
+        "sha256": "4d04b67a753b3cac8e1e7759745b27bc6a19ce9913ab303942384b634bc1fae0",
+        "bytes": 8958
+      },
+      {
+        "source": "src/test/business-cases/standard/01.03a-INVOICE_ubl.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.03a-INVOICE_ubl.xml",
+        "sha256": "281ed60e09df9921d5a963eb9d42d30868a1f628880335fc0fcf222812aaeaf3",
+        "bytes": 7120
+      },
+      {
+        "source": "src/test/business-cases/standard/01.03a-INVOICE_uncefact.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.03a-INVOICE_uncefact.xml",
+        "sha256": "4926207a26939a034845d9342ea6f5d664020da6f1c0dedf7c408564e6a19da2",
+        "bytes": 9753
+      },
+      {
+        "source": "src/test/business-cases/standard/01.04a-INVOICE_ubl.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.04a-INVOICE_ubl.xml",
+        "sha256": "91208ec877fabe65228471fb76b5ff7a24deeb6aa5ed88b568edded6e3968724",
+        "bytes": 5755
+      },
+      {
+        "source": "src/test/business-cases/standard/01.04a-INVOICE_uncefact.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.04a-INVOICE_uncefact.xml",
+        "sha256": "42ac152e480463adb81999aa7d70da490a8b709808e239f54531c7ddd4319b4f",
+        "bytes": 7638
+      },
+      {
+        "source": "src/test/business-cases/standard/01.05a-INVOICE_ubl.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.05a-INVOICE_ubl.xml",
+        "sha256": "09cff10c3ad2a6934e4825b1f5e1ab595410443ff2f150d3cda634d2f0eedc6c",
+        "bytes": 8200
+      },
+      {
+        "source": "src/test/business-cases/standard/01.05a-INVOICE_uncefact.xml",
+        "path": "fixtures/official/kosit-xrechnung-3.0/01.05a-INVOICE_uncefact.xml",
+        "sha256": "8f95097b5231474c835bf6685aa215bd41076af8ac0c0c8be0e98fdd93001764",
+        "bytes": 12394
+      }
+    ]
+  },
+  "cen": {
+    "repo": "https://github.com/ConnectingEurope/eInvoicing-EN16931",
+    "sha": "07682d7185214989c903923664ae5cf233b4cf31",
+    "license": "EUPL-1.2",
+    "files": [
+      {
+        "source": "ubl/examples/BIS3_Invoice_positive.XML",
+        "path": "fixtures/official/cen-en16931/ubl/BIS3_Invoice_positive.xml",
+        "sha256": "97f41a92907521c354945658707ca1cd4209b31489399051e75797ab59c4851b",
+        "bytes": 5949
+      },
+      {
+        "source": "ubl/examples/BIS3_Invoice_negativ.XML",
+        "path": "fixtures/official/cen-en16931/ubl/BIS3_Invoice_negativ.xml",
+        "sha256": "8563b0537944baa16b85980e6bf95cb95c22df71cde946952d22c2a90e7315a7",
+        "bytes": 5958
+      },
+      {
+        "source": "ubl/examples/guide-example1.xml",
+        "path": "fixtures/official/cen-en16931/ubl/guide-example1.xml",
+        "sha256": "8cf298f82ccc0b1e0a3fd57d07dd39f4c174ee6739e147020f22c8aebb364ca5",
+        "bytes": 21376
+      },
+      {
+        "source": "cii/examples/CII_business_example_01.xml",
+        "path": "fixtures/official/cen-en16931/cii/CII_business_example_01.xml",
+        "sha256": "2ce8286333f4c2019166c505642963e1222f54c18558ae4210fd41fd5d526b2f",
+        "bytes": 26758
+      },
+      {
+        "source": "cii/examples/CII_business_example_02.xml",
+        "path": "fixtures/official/cen-en16931/cii/CII_business_example_02.xml",
+        "sha256": "53a636ac10592aa6fdc280190a366955380a64883519a4d58926b96802eb7163",
+        "bytes": 10178
+      },
+      {
+        "source": "cii/examples/CII_example1.xml",
+        "path": "fixtures/official/cen-en16931/cii/CII_example1.xml",
+        "sha256": "0c12e3ca9aab58299e6271b89d061274694c62159510ca2d848f13d287ee4f99",
+        "bytes": 34459
+      }
+    ]
+  }
+}

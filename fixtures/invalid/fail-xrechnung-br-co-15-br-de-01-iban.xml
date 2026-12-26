@@ -47,7 +47,7 @@
   <cac:PaymentMeans>
     <cbc:PaymentMeansCode>30</cbc:PaymentMeansCode>
     <cac:PayeeFinancialAccount>
-      <!-- INTENTIONAL DEFECT 2 (BR-IBAN-01): Invalid Mod-97 IBAN checksum -->
+      <!-- INTENTIONAL DEFECT 2 (CheckEInvoice custom IBAN Mod-97 check, non-CEN ID BR-IBAN-01): Invalid Mod-97 IBAN checksum -->
       <cbc:ID>DE00370400440532013000</cbc:ID>
     </cac:PayeeFinancialAccount>
   </cac:PaymentMeans>
